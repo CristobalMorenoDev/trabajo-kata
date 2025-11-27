@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destino Digital - Cursos Expertos para tu Pyme</title>
+    <link rel="stylesheet" href="./styles/style.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="index.html" class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="17 7 17 17 7 17"></polyline></svg>
+            <span class="logo-text">Destino Digital</span>
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="contact.html">Contáctanos</a></li>
+                <li><a href="courses.html">Coursos</a></li>
+            </ul>
+        </nav>
+        <a href="login.html" class="btn-login">Iniciar sesión</a>
+    </header>
+
+    <main class="hero-section container">
+        
+        <div class="hero-content">
+            <h1>Digitaliza tu Pyme con Nuestros Cursos Expertos</h1>
+            <p>Ayudamos a pequeñas y medianas empresas a dominar las herramientas digitales para crecer y competir.</p>
+            <a href="#cursos" class="btn-cta">Ver Cursos</a>
+        </div>
+        
+        <div class="hero-image">
+            <img src="placeholder.jpg" alt="Personas en un taller de capacitación digital sonriendo" style="width: 100%; height: auto; border-radius: 8px;">
+        </div>
+    </main>
+
+    <style>
+        .hero-section {
+            display: grid;
+            /* Dos columnas: 1 para contenido, 1 para imagen */
+            grid-template-columns: 1fr 1fr; 
+            align-items: center;
+            padding: 80px 5%;
+            min-height: calc(100vh - 80px); /* Altura mínima para que ocupe casi toda la pantalla */
+            gap: 50px;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            line-height: 1.1;
+            margin-bottom: 20px;
+            color: var(--color-texto-oscuro);
+        }
+
+        .hero-content p {
+            font-size: 1.25rem;
+            margin-bottom: 40px;
+            color: #666;
+        }
+
+        .hero-image {
+            /* Simula el espacio que ocuparía la imagen */
+            background-color: var(--color-fondo-claro);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 350px;
+            border-radius: 8px;
+        }
+
+        /* Responsividad para el Hero */
+        @media (max-width: 992px) {
+            .hero-section {
+                /* En pantallas pequeñas, apila las columnas */
+                grid-template-columns: 1fr; 
+                text-align: center;
+                padding: 50px 5%;
+            }
+
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-content p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+
+</body>
+</html>

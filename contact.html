@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contáctanos - Destino Digital</title>
+        <link rel="stylesheet" href="./styles/style.css">
+    </head>
+    <body>
+
+        <header class="header">
+            <a href="index.html" class="logo">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-arrow-up-right"><line x1="7" y1="17" x2="17" y2="7"></polyline><polyline points="17 7 17 17 7 17"></polyline></svg>
+                <span class="logo-text">Destino Digital</span>
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="contact.html">Contáctanos</a></li>
+                    <li><a href="courses.html">Coursos</a></li>
+                </ul>
+            </nav>
+            <a href="login.html" class="btn-login">Iniciar sesión</a>
+        </header>
+
+        <main class="contact-section container">
+            <div class="contact-header">
+                <h1>Inicia la Transformación Digital de tu Empresa</h1>
+                <p>Uno de nuestros expertos en digitalización de Pymes analizará tus necesidades. Completa tus datos y te contactaremos para diseñar un plan de capacitación a la medida.</p>
+            </div>
+
+            <form action="/submit-contact" method="POST" class="contact-form">
+                
+                <fieldset class="form-fieldset">
+                    <legend>Tus Datos de Contacto</legend>
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cargo">Cargo en la Empresa</label>
+                        <input type="text" id="cargo" name="cargo" placeholder="Ej: Gerente de Ventas" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email_corp">Email Corporativo</label>
+                        <input type="email" id="email_corp" name="email_corp" placeholder="tu.correo@empresa.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono / WhatsApp</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="+XX XXXX XXXX" required>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-fieldset">
+                    <legend>Datos de tu Empresa</legend>
+                    <div class="form-group">
+                        <label for="nombre_empresa">Nombre de la Empresa</label>
+                        <input type="text" id="nombre_empresa" name="nombre_empresa" placeholder="Nombre de tu Pyme" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="website">Sitio Web (Opcional)</label>
+                        <input type="url" id="website" name="website" placeholder="https://www.tuempresa.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="rubro">Rubro o Industria</label>
+                        <select id="rubro" name="rubro" required>
+                            <option value="">Selecciona tu rubro</option>
+                            <option value="retail">Retail</option>
+                            <option value="gastronomia">Gastronomía</option>
+                            <option value="servicios">Servicios</option>
+                            <option value="salud">Salud</option>
+                            <option value="manufactura">Manufactura</option>
+                            <option value="educacion">Educación</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="empleados">Número de Empleados</label>
+                        <select id="empleados" name="empleados" required>
+                            <option value="">Selecciona rango</option>
+                            <option value="1-5">1-5</option>
+                            <option value="6-20">6-20</option>
+                            <option value="21-50">21-50</option>
+                            <option value="+50">+50</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <fieldset class="form-fieldset">
+                    <legend>¿Qué Capacitación Necesitas?</legend>
+                    <div class="form-group checkbox-group">
+                        <label>Cursos de Interés (Puedes marcar varios):</label>
+                        <div>
+                            <input type="checkbox" id="marketing" name="cursos" value="marketing">
+                            <label for="marketing">Marketing Digital 360 para Pymes: <span class="checkbox-desc">(Aprende a crear estrategias, SEO y campañas de anuncios desde cero).</span></label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="redes" name="cursos" value="redes">
+                            <label for="redes">Gestión Profesional de Redes Sociales: <span class="checkbox-desc">(Domina la creación de contenido, métricas y publicidad en Meta, TikTok y LinkedIn).</span></label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="ofimatica" name="cursos" value="ofimatica">
+                            <label for="ofimatica">Maestría en Ofimática y Productividad: <span class="checkbox-desc">(De Básico a Experto en Excel, Power BI y Google Workspace).</span></label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="operaciones" name="cursos" value="operaciones">
+                            <label for="operaciones">Digitalización de Operaciones: <span class="checkbox-desc">(Implementa herramientas de gestión de proyectos, CRM y automatización).</span></label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="personalizado" name="cursos" value="personalizado">
+                            <label for="personalizado">Plan Personalizado: <span class="checkbox-desc">(Cuéntanos qué necesitas).</span></label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensaje">Mensaje Adicional</label>
+                        <textarea id="mensaje" name="mensaje" rows="5" placeholder="Ej: Somos 15 personas y queremos enfocarnos solo en Excel."></textarea>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn-cta submit-contact-btn">Solicitar Asesoría</button>
+            </form>
+        </main>
+
+    </body>
+</html>

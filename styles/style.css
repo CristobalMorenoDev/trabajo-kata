@@ -1,0 +1,468 @@
+/* style.css */
+
+/* --- Variables y Reset Básico --- */
+:root {
+    --color-principal: #007bff; /* Un azul primario para botones */
+    --color-texto-oscuro: #333;
+    --color-fondo-claro: #f8f9fa;
+    --color-borde: #ccc;
+    --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    line-height: 1.6;
+    color: var(--color-texto-oscuro);
+    background-color: white; /* Fondo blanco para las páginas */
+}
+
+/* --- Estilos del Encabezado (Header) --- */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-principal); /* Color del logo para el ejemplo */
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.logo-text {
+    margin-left: 8px;
+}
+
+/* Navegación */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--color-texto-oscuro);
+    font-weight: 500;
+    padding: 5px 0;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--color-principal);
+}
+
+/* Botón "Iniciar sesión" */
+.btn-login {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #0056b3; /* Un azul más oscuro al pasar el ratón */
+}
+
+
+/* --- Estilos comunes para Secciones --- */
+.container {
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.hero-section{
+    padding: 20px !important;
+}
+
+/* --- Estilos de Botones de CTA --- */
+.btn-cta {
+    background-color: #f7931e; /* Color naranja distintivo */
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-cta:hover {
+    background-color: #e07b00;
+}
+
+/* --- Estilos para la Página de Contacto --- */
+.contact-section {
+    padding: 50px 5%;
+    background-color: var(--color-fondo-claro); /* Añadimos el fondo claro aquí */
+    min-height: calc(100vh - 80px); /* Ocupa el espacio restante */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centra horizontalmente el formulario */
+}
+
+.contact-header {
+    text-align: center;
+    margin-bottom: 40px;
+    max-width: 800px; /* Ancho máximo para el texto del encabezado */
+}
+
+.contact-header h1 {
+    font-size: 2.5rem;
+    color: var(--color-texto-oscuro);
+    margin-bottom: 15px;
+}
+
+.contact-header p {
+    font-size: 1.1rem;
+    color: #555;
+    margin: 0 auto;
+}
+
+.contact-form {
+    background-color: white;
+    padding: 40px; /* Incrementamos el padding para más espacio */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    max-width: 800px; /* Ancho máximo para el formulario */
+    margin-top: 20px; /* Espacio entre el header del contacto y el form */
+}
+
+.form-fieldset {
+    border: 1px solid var(--color-borde);
+    border-radius: 6px;
+    padding: 25px;
+    margin-bottom: 30px;
+    background-color: white; /* Aseguramos fondo blanco para fieldsets */
+}
+
+.form-fieldset legend {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--color-principal);
+    padding: 0 10px;
+    margin-left: -10px; /* Alinea la leyenda con el borde del fieldset */
+    background-color: white; /* Fondo blanco para la leyenda */
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: var(--color-texto-oscuro);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group input[type="url"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-borde);
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: var(--fuente-principal);
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--color-principal);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.form-group textarea {
+    resize: vertical; /* Permite redimensionar verticalmente */
+    min-height: 100px;
+}
+
+/* Estilos para Checkboxes */
+.checkbox-group div {
+    margin-bottom: 15px;
+    display: flex;
+    align-items: flex-start; /* Alinea el texto con el checkbox */
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-right: 10px;
+    transform: scale(1.2); /* Hace el checkbox un poco más grande */
+    margin-top: 5px; /* Ajuste vertical */
+    flex-shrink: 0; /* Evita que el checkbox se encoja */
+}
+
+.checkbox-group label {
+    font-weight: normal; /* El label principal no tan bold */
+    display: flex; /* Usamos flex para alinear el texto de la descripción */
+    flex-direction: column; /* Coloca la descripción debajo del texto principal */
+    margin-bottom: 0;
+    color: var(--color-texto-oscuro);
+}
+
+.checkbox-group label span {
+    font-weight: 400; /* Asegura que la descripción no sea bold */
+}
+
+.checkbox-group .checkbox-desc {
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 2px; /* Espacio entre el título del curso y la descripción */
+}
+
+
+.submit-contact-btn {
+    width: 100%;
+    padding: 18px; /* Un poco más grande para el botón principal */
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+/* Media Queries para responsividad del formulario */
+@media (max-width: 768px) {
+    .contact-header h1 {
+        font-size: 1.8rem;
+    }
+    .contact-header p {
+        font-size: 1rem;
+    }
+    .contact-form {
+        padding: 25px;
+    }
+    .form-fieldset {
+        padding: 15px;
+    }
+    .form-fieldset legend {
+        font-size: 1.1rem;
+    }
+    .submit-contact-btn {
+        font-size: 1.1rem;
+        padding: 15px;
+    }
+}
+
+/* style.css (añadir al final) */
+
+/* --- Estilos para la Página de Cursos --- */
+.courses-section {
+    padding: 50px 5%;
+    background-color: var(--color-fondo-claro);
+    min-height: calc(100vh - 80px);
+    text-align: center;
+}
+
+.courses-header {
+    margin-bottom: 50px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.courses-header h1 {
+    font-size: 2.8rem;
+    color: var(--color-texto-oscuro);
+    margin-bottom: 15px;
+}
+
+.courses-header p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+.courses-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* 3 columnas adaptativas */
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.course-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Para empujar el botón al final */
+    transition: transform 0.3s ease;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+}
+
+.course-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto 20px auto; /* Centrar icono */
+    border-radius: 50%;
+    background-color: var(--color-fondo-claro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.course-icon img {
+    max-width: 70%;
+    max-height: 70%;
+    border-radius: 50%; /* Si la imagen ya es circular */
+}
+
+.course-card h2 {
+    font-size: 1.8rem;
+    color: var(--color-principal);
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.course-card p {
+    font-size: 1rem;
+    color: #666;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Permite que el párrafo ocupe espacio si varía su contenido */
+}
+
+.course-card ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.course-card ul li {
+    margin-bottom: 8px;
+    padding-left: 25px;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.course-card ul li::before {
+    content: '✔'; /* Símbolo de checkmark */
+    color: #28a745; /* Color verde */
+    position: absolute;
+    left: 0;
+    font-weight: bold;
+}
+
+.btn-cta-small {
+    background-color: #f7931e;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    display: inline-block; /* Ocupa el ancho necesario */
+    margin-top: auto; /* Empuja el botón al final de la tarjeta */
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-cta-small:hover {
+    background-color: #e07b00;
+}
+
+.courses-cta {
+    background-color: var(--color-principal);
+    color: white;
+    padding: 40px;
+    border-radius: 10px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.courses-cta h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.courses-cta p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+/* Ajustes para el botón CTA dentro de courses-cta */
+.courses-cta .btn-cta {
+    background-color: white; /* Botón blanco dentro de la sección azul */
+    color: var(--color-principal);
+    border: 2px solid white;
+}
+
+.courses-cta .btn-cta:hover {
+    background-color: #e0e0e0;
+    color: var(--color-principal);
+}
+
+
+/* Media Queries para responsividad de la página de cursos */
+@media (max-width: 768px) {
+    .courses-header h1 {
+        font-size: 2rem;
+    }
+    .courses-header p {
+        font-size: 1rem;
+    }
+    .courses-grid {
+        grid-template-columns: 1fr; /* Una columna en móviles */
+    }
+    .course-card {
+        padding: 25px;
+    }
+    .course-card h2 {
+        font-size: 1.5rem;
+    }
+    .courses-cta {
+        padding: 30px;
+    }
+    .courses-cta h3 {
+        font-size: 1.5rem;
+    }
+    .courses-cta p {
+        font-size: 1rem;
+    }
+}
+
+/* --- Media Queries para Responsividad --- */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .btn-login {
+        align-self: flex-end;
+    }
+}
